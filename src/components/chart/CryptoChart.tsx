@@ -6,7 +6,7 @@ import ScaleToggle from "@/src/components/controls/ScaleToggle";
 import CryptoChartDisplay from "@/src/components/chart/CryptoChartDisplay";
 import ChartStatus from "@/src/components/chart/ChartStatus";
 import {useRef} from "react";
-import ExportButton from "@/src/components/chart/ExportButton";
+import ExportButton from "@/src/components/controls/ExportButton";
 
 export default function CryptoChart() {
 	const chartRef = useRef<HTMLDivElement>(null);
